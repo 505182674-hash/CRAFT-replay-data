@@ -21,7 +21,8 @@ def verify():
         expected, name = line.split("  ", 1)
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == expected, name
     for script in ("tables/table1/recompute.py", "tables/table2/verify.py", "tables/table3/verify.py",
-                   "figure4/verify.py", "diagnostics/verify.py"):
+                   "figure1/verify.py", "figure4/verify.py", "figure5/verify.py",
+                   "figure6/verify.py", "figure7/verify.py", "diagnostics/verify.py"):
         subprocess.run([sys.executable, "-I", "-B", str(ROOT / script)], check=True)
     t1 = read("tables/table1/main_table_five_seed.csv")
     t2 = read("tables/table2/ablation.csv")
