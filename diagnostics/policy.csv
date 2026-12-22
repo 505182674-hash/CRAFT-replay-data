@@ -1,0 +1,6 @@
+arm,dataset,active_head_batches,eligible_head_batches,admitted,boundaries,mean_active_weight
+independent,core50,3939,5600,62,70,0.3402105209705528
+independent,eth80,1335,1500,73,75,0.5823255768132986
+independent,openloris,4188,4400,54,55,0.3042896731244656
+independent,pooled,13024,17775,265,285,0.38299678700433437
+independent,smallnorb,3562,6275,76,85,0.4481446141915855
