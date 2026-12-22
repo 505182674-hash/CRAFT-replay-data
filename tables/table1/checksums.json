@@ -1,0 +1,10 @@
+{
+  "counts.jsonl": "15e6bd402a90a642213b7e8bae0c68dadb2c251e443ef5568492390841152253",
+  "curves.csv": "be31ab8f6299f77db3d85c06e698b8a6d04659c3aec2a64369d2747ddefd2a0d",
+  "main_table_five_seed.csv": "c5b02a2e4c199a99122af5ad0cc91afe16efa370a15cca1c5b1161f669592eda",
+  "per_seed_all_methods.csv": "1167b8d58bceb0f288b5c6bbdad54100b9aad7149fd749b2c15cd86c73cfa2bd",
+  "provenance.json": "a6e474b88a0b0534d95beac33d05135794429c159d2124c5a8dc1e7deb321cc8",
+  "recompute.py": "c8c5e8f6daa9f7767c5b707c847eb79714530040d1e0a6613dc7222db3b7c17a",
+  "seeds.csv": "d4bb02ab843f96828545b2cbdebcbcf9d541d58e810c00d7609272edd938fd19",
+  "study.json": "a1ae106e642a25b1a3f3d79e75215e647fe5283973f1b788bdb45aa74aa6d255"
+}
