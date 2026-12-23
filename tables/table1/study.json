@@ -1,0 +1,121 @@
+{
+  "streams": {
+    "openloris": {
+      "tasks": 12,
+      "seeds": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "folds": [
+        0
+      ],
+      "split": "69 classes, full public train / public validation; pool three of 36 view segments per task; native order, no sample cap"
+    },
+    "core50": {
+      "tasks": 8,
+      "seeds": [
+        53117,
+        53118,
+        53119,
+        53120,
+        53121
+      ],
+      "folds": [
+        0,
+        1
+      ],
+      "split": "NI training sessions 11, 4, 2, 9, 1, 6, 5, 8. Complementary frame halves (<150 and >=150) within each session. Sessions 3, 7, 10 are excluded."
+    },
+    "smallnorb": {
+      "tasks": 18,
+      "seeds": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "folds": [
+        0
+      ],
+      "split": "Original left camera, official disjoint training/test objects, 18 azimuths; all training images and test images."
+    },
+    "eth80": {
+      "tasks": 4,
+      "seeds": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "split": "Original four-sector ETH-80 main-table protocol, object ranks f and f+5 held out, paired calculation."
+    }
+  },
+  "methods": {
+    "fine_tuning": {
+      "name": "Fine-tuning",
+      "source": "—"
+    },
+    "joint": {
+      "name": "Joint",
+      "source": "—"
+    },
+    "er": {
+      "name": "ER",
+      "source": "ICML workshop 2019"
+    },
+    "mir": {
+      "name": "MIR",
+      "source": "NeurIPS 2019"
+    },
+    "cbrs": {
+      "name": "ER+CBRS",
+      "source": "ICML 2020"
+    },
+    "der": {
+      "name": "DER",
+      "source": "NeurIPS 2020"
+    },
+    "derpp": {
+      "name": "DER++",
+      "source": "NeurIPS 2020"
+    },
+    "gmed": {
+      "name": "ER+GMED",
+      "source": "NeurIPS 2021"
+    },
+    "er_ace": {
+      "name": "ER-ACE",
+      "source": "ICLR 2022"
+    },
+    "esmer": {
+      "name": "ESMER",
+      "source": "ICLR 2023"
+    },
+    "ocar": {
+      "name": "OCAR",
+      "source": "ICML 2025"
+    },
+    "vas": {
+      "name": "VAS",
+      "source": "IFAC-PapersOnLine 2025"
+    },
+    "independent": {
+      "name": "CRAFT",
+      "source": "This work"
+    }
+  },
+  "FAA": "Mean final task accuracy in percent",
+  "AF": "For nonlast tasks: mean of highest task accuracy since arrival minus final task accuracy in percentage points"
+}
